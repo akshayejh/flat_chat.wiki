@@ -47,7 +47,10 @@ FlatPageHeader() - can be used to create quick action bar.
 | prefixWidget | **Widget** - You can place another widget or **FlatActionButton** - to use it as a menu button or back button. |
 
 
-**Example: **
+
+**Example:**
+
+
 
    ```dart
 	FlatPageHeader(
@@ -74,7 +77,10 @@ FlatSectionHeader() - can be used to create division between different sections 
 | textColor | **Color** - Custom text color for the header |
 
 
-**Example: **
+
+**Example:**
+
+
 
    ```dart
 	FlatSectionHeader(
@@ -95,7 +101,11 @@ FlatAddStoryBtn()
 | size | **double** - Custom size of the button. |
 | onPressed | **Function** - Perform function when clicked. |
 
-**Example: **
+
+
+**Example:**
+
+
 
    ```dart
 	FlatAddStoryBtn(
@@ -125,7 +135,11 @@ FlatProfileImage() - let's you create quick profile image widgets, which can be 
 | backgroundColor | **Color** - Assign a custom background color to the image. This is necessary for the border of online indicator. **More Info Coming Soon.** |
 | onPressed | **Function** - Perform function when clicked. |
 
-**Example: **
+
+
+**Example:**
+
+
 
    ```dart
 	FlatProfileImage(
@@ -154,7 +168,11 @@ FlatProfileImage() - let's you create quick profile image widgets, which can be 
 | multiLineMessage | **true/false** - If true, it will allow the chat item to display the full message instead of single line ellipsed message. |
 | onPressed | **Function** - Perform function when clicked. |
 
-**Example: **
+
+
+**Example:**
+
+
 
    ```dart
 	FlatChatItem(
@@ -184,7 +202,11 @@ FlatProfileImage() - let's you create quick profile image widgets, which can be 
 | maxWidth | **double** - Maximum widget an message can occupy. |
 | minWidth | **double** - Minimum widget an message can occupy. |
 
-**Example: **
+
+
+**Example:**
+
+
 
    ```dart
 	FlatChatMessage(  
@@ -204,7 +226,11 @@ FlatProfileImage() - let's you create quick profile image widgets, which can be 
 | roundedCorners | **true/false** - Enables or disables rounded corners for the input box. |
 | WIP | **More Features Coming Soon** |
 
-**Example: **
+
+
+**Example:**
+
+
 
    ```dart
 	FlatMessageInputBox(
@@ -228,7 +254,11 @@ FlatProfileImage() - let's you create quick profile image widgets, which can be 
 | textColor | **Color** - Custom text color. |
 | text | **String** - Display text in counter. |
 
-**Example: **
+
+
+**Example:**
+
+
 
    ```dart
 	FlatCounter(
@@ -246,7 +276,11 @@ FlatProfileImage() - let's you create quick profile image widgets, which can be 
 | iconSize | **double** - Change the size of the icon. |
 | onPressed | **Function** - Perform function when clicked. |
 
-**Example: **
+
+
+**Example:**
+
+
 
    ```dart
 	FlatActionButton(
