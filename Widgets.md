@@ -1,4 +1,4 @@
-# Widgets:
+# Documentation:
 
 This project is currently work in progress. Some widgets might not have all the features yet. Stay tuned for latest updates.
 
