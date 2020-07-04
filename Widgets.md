@@ -224,6 +224,8 @@ FlatProfileImage() - let's you create quick profile image widgets, which can be 
 | prefix | **Widget** - Add a custom widget before the message input field. **FlatActionButton** - Can be used. |
 | suffix | **Widget** - Add a custom widget after the message input field. **FlatActionButton** - Can be used. |
 | roundedCorners | **true/false** - Enables or disables rounded corners for the input box. |
+| onChanged | **Function** - Define what should happen when the text in message input box changes. |
+| onSubmitted | **Function** - Define what should happen when the input box is submitted. |
 | WIP | **More Features Coming Soon** |
 
 
