@@ -15,7 +15,7 @@ FlatPageWrapper() - helps you create quick pages with header, body and footer, w
 | children | You can add list of widgets to this property, just as you would do with a ListView. |
 | reverseBodyList | **true/false** -  If "true", the whole body content will be reveresed. It's useful for showing chat list. |
 
-***Example: ***
+###Example:
 
    ```dart
 	FlatPageWrapper(
