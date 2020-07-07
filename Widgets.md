@@ -32,6 +32,36 @@ FlatPageWrapper() - helps you create quick pages with header, body and footer, w
 	);
    ```
 
+## Info Page Wrapper
+FlatInfoPageWrapper() - can be used to create quick info pages with centered heading and subheading. This wrapper contains 3 sections - header, body and footer.
+
+|  Properties | Values |
+| ------------ | ------------ |
+| heading | **Updating Info - check back soon** |
+| headingColor |  |
+| subHeading |  |
+| subHeadingColor |  |
+| backgroundColor |  |
+| body |  |
+| footer |  |
+
+
+## Primary Button
+FlatPrimaryButton() - can be used to create quick button with prefix and suffix icons.
+
+| Properties | Values |
+| ------------ | ------------ |
+| backgroundColor | **Updating Info - check back soon** |
+| text |  |
+| color |  |
+| contentSize |  |
+| textSize |  |
+| onPressed |  |
+| enabled |  |
+| textAlign |  |
+| prefixIcon |  |
+| suffixIcon |  |
+
 ## Page Header
 
 FlatPageHeader() - can be used to create quick action bar.
