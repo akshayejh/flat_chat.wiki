@@ -72,14 +72,14 @@ FlatPrimaryButton() - can be used to create quick button with prefix and suffix 
 
 
    ```dart
-         FlatPrimaryButton(
-            onPressed: () {
-              Navigator.pushNamed(context, Homepage.id);
-            },
-            prefixIcon: Icons.arrow_back,
-            textAlign: TextAlign.right,
-            text: "Primary Button - Back",
-          );
+      FlatPrimaryButton(
+         onPressed: () {
+           Navigator.pushNamed(context, Homepage.id);
+         },
+         prefixIcon: Icons.arrow_back,
+         textAlign: TextAlign.right,
+         text: "Primary Button - Back",
+       );
    ```
 
 ## Page Header
