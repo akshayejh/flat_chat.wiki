@@ -37,13 +37,13 @@ FlatInfoPageWrapper() - can be used to create quick info pages with centered hea
 
 |  Properties | Values |
 | ------------ | ------------ |
-| heading | **Updating Info - check back soon** |
-| headingColor |  |
-| subHeading |  |
-| subHeadingColor |  |
-| backgroundColor |  |
-| body |  |
-| footer |  |
+| heading | **String** - Enter the title you want for the page heading. |
+| headingColor | **Color** - Color for the heading text. |
+| subHeading | **String** - Enter the text for the Subheading of the page. |
+| subHeadingColor | **Color** - Color for the Subheading text. |
+| backgroundColor | **Color** - Background color for the page. |
+| body | **Widget** - Any widget for the body of the page. |
+| footer | **Widget** - Any widget for the footer of the page. |
 
    ```dart
       FlatInfoPageWrapper(
@@ -55,20 +55,20 @@ FlatInfoPageWrapper() - can be used to create quick info pages with centered hea
    ```
 
 ## Primary Button
-FlatPrimaryButton() - can be used to create quick button with prefix and suffix icons.
+FlatPrimaryButton() - can be used to create a quick button with prefix and suffix icons.
 
 | Properties | Values |
 | ------------ | ------------ |
-| backgroundColor | **Updating Info - check back soon** |
-| text |  |
-| color |  |
-| contentSize |  |
-| textSize |  |
-| onPressed |  |
-| enabled |  |
-| textAlign |  |
-| prefixIcon |  |
-| suffixIcon |  |
+| backgroundColor | **Color** - Color for the button background. |
+| text | **String** - Text to display on button. |
+| color | **Color** - Color for the text and the icons of the button. |
+| contentSize | **Double** - Size of the both side icons. |
+| textSize | **Double** - Size of the button text. |
+| onPressed | **Function** - Function to trigger on button click. |
+| enabled | **Boolean** - Button Enabled/Disabled. |
+| textAlign | **TextAlign** - Alignment of the text inside button. |
+| prefixIcon | **IconData** - Icon on the left side of the button. |
+| suffixIcon | **IconData** - Icon on the right side of the button. |
 
 
    ```dart
